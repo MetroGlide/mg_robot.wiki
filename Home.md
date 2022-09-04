@@ -1,7 +1,7 @@
 Welcome to the horiokart2021 wiki!
 
 
-2022年度計画
+# 2022年度計画
 
 [[https://tsukubachallenge.jp/2022/]]
 
@@ -16,8 +16,8 @@ Welcome to the horiokart2021 wiki!
 - 11/20日 本走行（参加予定）
 
 
-2022年度作業記録・議事
+# 2022年度作業記録・議事
 
-[[9_3土・9_4日]]
+## [[9_3土・9_4日]]
 - 9/3団地試験
 - 9/4打ち合わせ
